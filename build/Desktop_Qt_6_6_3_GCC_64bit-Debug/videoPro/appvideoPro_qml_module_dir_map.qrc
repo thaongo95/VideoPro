@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="/qt/qml/videoPro">/home/b6/Works/videoPro/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/videoPro</file>
-
-  </qresource>
-</RCC>
