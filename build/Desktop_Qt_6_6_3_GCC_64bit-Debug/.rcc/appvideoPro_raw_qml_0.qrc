@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/videoPro/">
+    <file alias="Main.qml">/home/b6/Works/videoPro/Main.qml</file>
+  </qresource>
+</RCC>
+

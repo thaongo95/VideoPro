@@ -1,0 +1,10 @@
+-I
+/home/b6/Works/videoPro/build/Desktop_Qt_6_6_3_GCC_64bit-Debug
+-I
+/home/b6/Qt/6.6.3/gcc_64/./qml
+--resource
+/home/b6/Works/videoPro/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.rcc/qmake_videoPro.qrc
+--resource
+/home/b6/Works/videoPro/build/Desktop_Qt_6_6_3_GCC_64bit-Debug/.rcc/appvideoPro_raw_qml_0.qrc
+--module
+videoPro

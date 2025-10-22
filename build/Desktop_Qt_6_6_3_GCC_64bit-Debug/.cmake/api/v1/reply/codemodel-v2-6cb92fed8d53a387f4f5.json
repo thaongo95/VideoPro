@@ -1,0 +1,169 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-801f12faff64f09e1667.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "videoPro",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-09b435b9a35ae280924e.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-25d11b2ea81752350be9.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-cbc2e251713aa8b5ebf6.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-99e3db36ca162c08253f.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro-Debug-d68de31db4e9ac17c93a.json",
+					"name" : "appvideoPro",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_autogen-Debug-014ca84119b977bc5285.json",
+					"name" : "appvideoPro_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_autogen_timestamp_deps-Debug-988b0ee3de416259951a.json",
+					"name" : "appvideoPro_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_qmlimportscan-Debug-c323b36799d68eabdb3d.json",
+					"name" : "appvideoPro_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_qmllint-Debug-d13ee3fcc29b8a882e25.json",
+					"name" : "appvideoPro_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_qmllint_json-Debug-e69bb771da1d7b406416.json",
+					"name" : "appvideoPro_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_qmllint_module-Debug-3b7da055d50e2d3b8c18.json",
+					"name" : "appvideoPro_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_qmltyperegistration-Debug-947c290410d79ffbd2b0.json",
+					"name" : "appvideoPro_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appvideoPro_tooling::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appvideoPro_tooling-Debug-c3a00bef74bf5a4b7853.json",
+					"name" : "appvideoPro_tooling",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/b6/Works/videoPro/build/Desktop_Qt_6_6_3_GCC_64bit-Debug",
+		"source" : "/home/b6/Works/videoPro"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
